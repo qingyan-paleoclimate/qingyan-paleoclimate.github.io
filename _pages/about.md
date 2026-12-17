@@ -31,4 +31,4 @@ I received my bachelor's degree from the College of Atmospheric Sciences at Lanz
 
 ## Contact
 
-[yanqing@mail.iap.ac.cn](mailto:yanqing@mail.iap.ac.cn) · [ResearchGate](https://www.researchgate.net/profile/Qing-Yan-2)
+[yanqing@mail.iap.ac.cn](mailto:yanqing@mail.iap.ac.cn)
