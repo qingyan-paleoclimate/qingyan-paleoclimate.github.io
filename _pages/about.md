@@ -42,3 +42,32 @@ redirect_from:
 <p data-cn="2008 年，我在兰州大学大气科学学院获得学士学位，2013 年在中国科学院大气物理研究所获得博士学位。">I received my bachelor's degree from the College of Atmospheric Sciences at Lanzhou University in 2008 and my PhD from the Institute of Atmospheric Physics, Chinese Academy of Sciences, in 2013.</p>
 </div></section>
 </div>
+
+<!-- Visitor Statistics -->
+<section class="visitor-statistics" id="visitor-statistics">
+
+  <div class="head">
+    <h2>Visitor Statistics</h2>
+    <span>Global visitors</span>
+  </div>
+
+  <div class="visitor-map-container">
+    <a
+      href="https://www.visitordots.com/details/vd_ye7IfnHkzuw2Xz-7Q3619Q6b"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <img
+        src="https://map.visitordots.com/vmap/44241258597378.png"
+        alt="Global visitor distribution map"
+        loading="lazy">
+
+    </a>
+  </div>
+
+  <p class="visitor-caption">
+    Worldwide distribution of visitors to this website.
+  </p>
+
+</section>
+</div>
