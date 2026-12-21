@@ -1,77 +1,381 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="{{ site.description | escape }}"><title>Qing Yan · 燕青 | Paleoclimate and Climate Dynamics</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:22px}body{margin:0;color:#103748;background:#fdfdfa;font:16px/1.6 Arial,sans-serif}nav,section,footer,.wrap{width:min(86%,1140px);margin:auto}a{text-decoration:none;color:inherit}nav,footer,.links,.head{display:flex;align-items:center;gap:30px}nav{height:78px;font-size:14px}nav a:first-child{margin-right:auto;display:flex;align-items:center;gap:10px;font: bold 24px Georgia}button{color:inherit;background:none;border:1px solid #9cb1b5;padding:5px 15px;border-radius:22px;cursor:pointer}a:hover,button:hover{color:#aa4c23}
-header{background:#f2f6f4 url('{{ "/images/yan-range.webp" | relative_url }}') center bottom/100% auto no-repeat}.wrap{padding:clamp(55px,5vw,90px) 0 72px}.label,small{font:bold 11px/1.5 Arial;letter-spacing:2px;color:#246e74;text-transform:uppercase}.label:before{content:'';display:inline-block;background:#dc8557;height:2px;width:31px;vertical-align:middle;margin-right:12px}
-h1,h2,h3{font:normal 40px/1.15 Georgia,serif;margin:0}h1{font-size:clamp(70px,7vw,108px);letter-spacing:-4px;margin:15px 0 8px}h1 span{font:normal 29px 'Noto Serif CJK SC',serif;letter-spacing:3px;margin-left:20px}p{color:#405d68;margin:10px 0}.wrap p{max-width:min(45vw,510px);font-size:17px}.wrap .role{font-size:15px;margin:0 0 19px}.role b{color:#103748}.links{margin-top:28px;font-size:14px;gap:22px}.solid{background:#113c4d;color:white;padding:11px 19px;border-radius:5px}.solid:hover{background:#206a70;color:white}
-section{padding:56px 0;border-bottom:1px solid #cfdbda}h2{font-size:37px;letter-spacing:-1px}.head{justify-content:space-between;margin-bottom:27px}.head a,footer{font-size:14px;color:#22636a}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.grid svg{width:100%;display:block;border-radius:5px;transition:transform .24s}.grid a:hover svg{transform:translateY(-4px)}h3{font-size:25px;margin:19px 0 0}.grid p{font-size:15px}i{float:right;font:19px Arial;color:#21696d}.paper{display:grid;grid-template-columns:90px 1fr 30px;border-top:1px solid #cfdbda;padding:23px 0;font:22px/1.32 Georgia}.paper small{margin-top:6px}.paper em{display:block;font:14px Arial;color:#357274;margin-top:10px}.bio{display:flex;gap:40px;align-items:center}.bio img{width:128px;height:128px;border-radius:50%;object-fit:cover}.bio p{max-width:760px}footer{padding:34px 0;flex-wrap:wrap}footer a:last-child{margin-left:auto}
-@media(max-width:1000px){header{background-size:110% auto;background-position:left bottom}.links{gap:14px}.grid{gap:16px}.wrap p{max-width:52vw}}
-@media(max-width:760px){nav{height:auto;gap:14px;flex-wrap:wrap;padding:14px 0;font-size:13px}nav a:first-child{width:100%}button{position:absolute;right:7%;top:18px}.wrap{padding:42px 0 37vw}.wrap p{max-width:none;font-size:16px}.links{flex-wrap:wrap;gap:12px;font-size:13px}.solid{padding:9px 11px}h1{font-size:58px}h1 span{font-size:22px;margin-left:10px}.label{font-size:9px;letter-spacing:1px}header{background-size:100% auto}section{padding:38px 0}.grid{grid-template-columns:1fr;gap:22px}h2{font-size:30px}.paper{grid-template-columns:1fr 20px;font-size:20px}.paper small{grid-column:1/3;margin-bottom:9px}.head,.bio{align-items:start;flex-direction:column;gap:14px}footer{gap:14px}.bio img{width:88px;height:88px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media(min-width:1100px){header{background-size: min(100%, 1180px) auto;background-position:right bottom}}@media(max-width:760px){.wrap{padding-bottom:47vw}}
-.grid .scene{width:100%;aspect-ratio:2.54;display:block;border-radius:5px;background-image:url('{{ "/images/yan-research.webp" | relative_url }}');background-size:100% auto;background-position:center var(--y);transition:transform .22s}
-.grid article:hover .scene{transform:translateY(-3px)}
-.links{flex-wrap:wrap}.bio img[hidden]{display:none}
-@media(max-width:460px){nav{gap:10px;font-size:12px}.paper{font-size:18px}footer{font-size:13px}h1{font-size:48px}}
 
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ site.description | escape }}">
+<title>Qing Yan · 燕青 | Paleoclimate and Climate Dynamics</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:0;color:#103748;background:#fdfdfa;font:16px/1.6 Arial,sans-serif}
+nav,section,footer,.wrap{width:min(86%,1140px);margin:auto}
+a{text-decoration:none;color:inherit}
+nav,footer,.links,.head{display:flex;align-items:center;gap:30px}
+nav{height:78px;font-size:14px}
+nav a:first-child{margin-right:auto;display:flex;align-items:center;gap:10px;font:bold 24px Georgia}
+button{color:inherit;background:none;border:1px solid #9cb1b5;padding:5px 15px;border-radius:22px;cursor:pointer}
+a:hover,button:hover{color:#aa4c23}
+
+header{background:#f2f6f4 url('{{ "/images/yan-range.webp" | relative_url }}') center bottom/100% auto no-repeat}
+.wrap{padding:clamp(55px,5vw,90px) 0 72px}
+.label,small{font:bold 11px/1.5 Arial;letter-spacing:2px;color:#246e74;text-transform:uppercase}
+.label:before{content:'';display:inline-block;background:#dc8557;height:2px;width:31px;vertical-align:middle;margin-right:12px}
+
+h1,h2,h3{font:normal 40px/1.15 Georgia,serif;margin:0}
+h1{font-size:clamp(70px,7vw,108px);letter-spacing:-4px;margin:15px 0 8px}
+h1 span{font:normal 29px 'Noto Serif CJK SC',serif;letter-spacing:3px;margin-left:20px}
+p{color:#405d68;margin:10px 0}
+.wrap p{max-width:min(45vw,510px);font-size:17px}
+.wrap .role{font-size:15px;margin:0 0 19px}
+.role b{color:#103748}
+.links{margin-top:28px;font-size:14px;gap:22px}
+.solid{background:#113c4d;color:white;padding:11px 19px;border-radius:5px}
+.solid:hover{background:#206a70;color:white}
+
+section{padding:56px 0;border-bottom:1px solid #cfdbda}
+h2{font-size:37px;letter-spacing:-1px}
+.head{justify-content:space-between;margin-bottom:27px}
+.head a,footer{font-size:14px;color:#22636a}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.grid svg{width:100%;display:block;border-radius:5px;transition:transform .24s}
+.grid a:hover svg{transform:translateY(-4px)}
+h3{font-size:25px;margin:19px 0 0}
+.grid p{font-size:15px}
+i{float:right;font:19px Arial;color:#21696d}
+
+.paper{display:grid;grid-template-columns:90px 1fr 30px;border-top:1px solid #cfdbda;padding:23px 0;font:22px/1.32 Georgia}
+.paper small{margin-top:6px}
+.paper em{display:block;font:14px Arial;color:#357274;margin-top:10px}
+
+.bio{display:flex;gap:40px;align-items:center}
+.bio img{width:128px;height:128px;border-radius:50%;object-fit:cover}
+.bio p{max-width:760px}
+
+footer{padding:34px 0;flex-wrap:wrap}
+footer a:last-child{margin-left:auto}
+
+@media(max-width:1000px){
+  header{background-size:110% auto;background-position:left bottom}
+  .links{gap:14px}
+  .grid{gap:16px}
+  .wrap p{max-width:52vw}
+}
+
+@media(max-width:760px){
+  nav{height:auto;gap:14px;flex-wrap:wrap;padding:14px 0;font-size:13px}
+  nav a:first-child{width:100%}
+  button{position:absolute;right:7%;top:18px}
+  .wrap{padding:42px 0 37vw}
+  .wrap p{max-width:none;font-size:16px}
+  .links{flex-wrap:wrap;gap:12px;font-size:13px}
+  .solid{padding:9px 11px}
+  h1{font-size:58px}
+  h1 span{font-size:22px;margin-left:10px}
+  .label{font-size:9px;letter-spacing:1px}
+  header{background-size:100% auto}
+  section{padding:38px 0}
+  .grid{grid-template-columns:1fr;gap:22px}
+  h2{font-size:30px}
+  .paper{grid-template-columns:1fr 20px;font-size:20px}
+  .paper small{grid-column:1/3;margin-bottom:9px}
+  .head,.bio{align-items:start;flex-direction:column;gap:14px}
+  footer{gap:14px}
+  .bio img{width:88px;height:88px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+}
+
+@media(min-width:1100px){
+  header{background-size:min(100%,1180px) auto;background-position:right bottom}
+}
+
+@media(max-width:760px){
+  .wrap{padding-bottom:47vw}
+}
+
+.grid .scene{
+  width:100%;
+  aspect-ratio:2.54;
+  display:block;
+  border-radius:5px;
+  background-image:url('{{ "/images/yan-research.webp" | relative_url }}');
+  background-size:100% auto;
+  background-position:center var(--y);
+  transition:transform .22s
+}
+
+.grid article:hover .scene{transform:translateY(-3px)}
+.links{flex-wrap:wrap}
+.bio img[hidden]{display:none}
+
+@media(max-width:460px){
+  nav{gap:10px;font-size:12px}
+  .paper{font-size:18px}
+  footer{font-size:13px}
+  h1{font-size:48px}
+}
+
+/* Latest research */
 #latest{padding:38px 0 0;border:0}
 #latest h2{font-size:29px;margin-bottom:17px}
-.feature{background:#edf4f2;padding:28px clamp(19px,3vw,42px);border-left:4px solid #267378;border-radius:0 8px 8px 0;margin-bottom:12px}
+.feature{
+  background:#edf4f2;
+  padding:28px clamp(19px,3vw,42px);
+  border-left:4px solid #267378;
+  border-radius:0 8px 8px 0;
+  margin-bottom:12px
+}
 .feature h3{font-size:clamp(23px,2.1vw,31px);max-width:920px;margin:12px 0}
-.feature p{max-width:880px}.feature small{letter-spacing:1.2px}.feature time{color:#98502d}
+.feature p{max-width:880px}
+.feature small{letter-spacing:1.2px}
+.feature time{color:#98502d}
 .feature summary,.feature a{cursor:pointer;font-size:15px;color:#14646a;font-weight:bold}
-.feature details{margin:15px 0 10px}.feature a:hover,.feature summary:hover{color:#9a431e}
-@media(max-width:480px){nav{gap:8px;justify-content:space-between;font-size:12px}.feature small{font-size:10px}}
-</style><style>
-.feature.with-art{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,48px)}
+.feature details{margin:15px 0 10px}
+.feature a:hover,.feature summary:hover{color:#9a431e}
+
+@media(max-width:480px){
+  nav{gap:8px;justify-content:space-between;font-size:12px}
+  .feature small{font-size:10px}
+}
+
+/* Latest research figure */
+.feature.with-art{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(18px,3vw,48px)
+}
 .feature figure{margin:0;min-width:0}
-.feature .zoom{display:block;position:relative;background:white;border:1px solid #ccdcd9;border-radius:8px;padding:12px;cursor:zoom-in}
-.feature .zoom img{width:100%;display:block;max-height:334px;object-fit:contain}
-.feature .zoom span{display:block;text-align:center;font:600 13px/1.5 Arial;margin-top:8px}
+.feature .zoom{
+  display:block;
+  position:relative;
+  background:white;
+  border:1px solid #ccdcd9;
+  border-radius:8px;
+  padding:12px;
+  cursor:zoom-in
+}
+.feature .zoom img{
+  width:100%;
+  display:block;
+  max-height:334px;
+  object-fit:contain
+}
+.feature .zoom span{
+  display:block;
+  text-align:center;
+  font:600 13px/1.5 Arial;
+  margin-top:8px
+}
 .feature figcaption{font:13px/1.55 Arial;color:#415e67;margin-top:10px}
 .feature figcaption a{font-size:12px;font-weight:normal;text-decoration:underline}
-#viewer{padding:0;border:none;border-radius:9px;max-width:96vw;max-height:94vh;background:white}
+
+#viewer{
+  padding:0;
+  border:none;
+  border-radius:9px;
+  max-width:96vw;
+  max-height:94vh;
+  background:white
+}
 #viewer::backdrop{background:#06202cd9}
 #viewer .bar{display:flex;justify-content:flex-end;gap:12px;padding:9px}
 #viewer button{position:static;margin:0;color:#153c4b}
 #viewer .scroll{overflow:auto;max-height:calc(94vh - 62px)}
 #viewer img{display:block;width:min(92vw,81vh);height:auto;cursor:zoom-in}
 #viewer .large img{width:1998px;max-width:none;cursor:zoom-out}
-@media(max-width:780px){.feature.with-art{grid-template-columns:1fr}.feature .zoom img{max-height:none}}
-</style></head><body>
-<nav id="top"><a href="#top"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="20" cy="20" r="18"/><circle cx="18" cy="11" r="4" fill="#df8958" stroke="none"/><path d="M3 25L12 15 18 22 25 12 37 26M6 30L12 23 18 29 26 20 34 31M11 34Q18 30 29 34"/></svg>Qing Yan</a><a href="#latest" data-cn="最新成果">Latest</a><a href="#research-interests" data-cn="研究方向">Research</a><a href="#selected-publications" data-cn="精选论文">Publications</a><a href="#about" data-cn="个人简介">About</a><a href="#contact" data-cn="联系">Contact</a><button>中文</button></nav>
-{% capture latest_block %}<section id="latest"><h2 data-cn="最新研究成果">Latest research</h2>
-{% for item in site.data.highlights limit:3 %}
-<article class="feature{% if item.image %} with-art{% endif %}"><div>
-<small><time>{{ item.date | escape }}</time>　·　{{ item.journal | escape }}</small>
-<h3 data-cn="{{ item.title_cn | escape }}">{{ item.title | escape }}</h3>
-<p data-cn="{{ item.finding_cn | escape }}">{{ item.finding | escape }}</p>
-<details><summary data-cn="研究详情">Research details</summary>
-<p data-cn="{{ item.detail_cn | escape }}">{{ item.detail | escape }}</p></details>
-<a href="https://doi.org/{{ item.doi | escape }}" data-cn="阅读论文 ↗">Read paper ↗</a>
-</div>{% if item.image %}<figure><a class="zoom" href="{{ item.image | relative_url }}" target="_blank" rel="noopener"><img src="{{ item.image | relative_url }}" alt="{{ item.caption | escape }}"><span data-cn="放大查看 ↗">Enlarge figure ↗</span></a>
-<figcaption><span data-cn="{{ item.caption_cn | escape }}">{{ item.caption | escape }}</span><br><a href="{{ item.source | escape }}">{{ item.credit | escape }}</a> · <a href="{{ item.license_url | escape }}">{{ item.license | escape }}</a></figcaption></figure>{% endif %}</article>
-{% endfor %}
-</section>{% endcapture %}
+
+@media(max-width:780px){
+  .feature.with-art{grid-template-columns:1fr}
+  .feature .zoom img{max-height:none}
+}
+
+/* Visitor statistics */
+.visitor-statistics{
+  padding:38px 0 42px;
+  border-top:1px solid #cfdbda;
+  border-bottom:0
+}
+.visitor-statistics .head{margin-bottom:18px}
+.visitor-statistics .head h2{
+  font-size:29px;
+  margin:0
+}
+.visitor-statistics .visitor-map-container{
+  width:100%;
+  max-width:800px;
+  margin:0 auto
+}
+.visitor-statistics .visitor-map-container img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:0
+}
+.visitor-statistics .visitor-caption{
+  max-width:none;
+  text-align:center;
+  font-size:13px;
+  color:#71858a;
+  margin-top:10px
+}
+@media(max-width:760px){
+  .visitor-statistics{padding:28px 0}
+  .visitor-statistics .head h2{font-size:25px}
+}
+</style>
+</head>
+
+<body>
+
+<nav id="top">
+  <a href="#top">
+    <svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.7">
+      <circle cx="20" cy="20" r="18"/>
+      <circle cx="18" cy="11" r="4" fill="#df8958" stroke="none"/>
+      <path d="M3 25L12 15 18 22 25 12 37 26M6 30L12 23 18 29 26 20 34 31M11 34Q18 30 29 34"/>
+    </svg>
+    Qing Yan
+  </a>
+  <a href="#latest" data-cn="最新成果">Latest</a>
+  <a href="#research-interests" data-cn="研究方向">Research</a>
+  <a href="#selected-publications" data-cn="精选论文">Publications</a>
+  <a href="#about" data-cn="个人简介">About</a>
+  <a href="#contact" data-cn="联系">Contact</a>
+  <button>中文</button>
+</nav>
+
+{% capture latest_block %}
+<section id="latest">
+  <h2 data-cn="最新研究成果">Latest research</h2>
+
+  {% for item in site.data.highlights limit:3 %}
+  <article class="feature{% if item.image %} with-art{% endif %}">
+    <div>
+      <small><time>{{ item.date | escape }}</time>　·　{{ item.journal | escape }}</small>
+      <h3 data-cn="{{ item.title_cn | escape }}">{{ item.title | escape }}</h3>
+      <p data-cn="{{ item.finding_cn | escape }}">{{ item.finding | escape }}</p>
+      <details>
+        <summary data-cn="研究详情">Research details</summary>
+        <p data-cn="{{ item.detail_cn | escape }}">{{ item.detail | escape }}</p>
+      </details>
+      <a href="https://doi.org/{{ item.doi | escape }}" data-cn="阅读论文 ↗">Read paper ↗</a>
+    </div>
+
+    {% if item.image %}
+    <figure>
+      <a class="zoom" href="{{ item.image | relative_url }}" target="_blank" rel="noopener">
+        <img src="{{ item.image | relative_url }}" alt="{{ item.caption | escape }}">
+        <span data-cn="放大查看 ↗">Enlarge figure ↗</span>
+      </a>
+      <figcaption>
+        <span data-cn="{{ item.caption_cn | escape }}">{{ item.caption | escape }}</span>
+        <br>
+        <a href="{{ item.source | escape }}">{{ item.credit | escape }}</a>
+        ·
+        <a href="{{ item.license_url | escape }}">{{ item.license | escape }}</a>
+      </figcaption>
+    </figure>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+{% endcapture %}
+
 {% assign split_point = '<section id="research-interests">' %}
 {% if content contains split_point %}
-{% assign insertion = latest_block | append: split_point %}
-{{ content | replace_first: split_point, insertion }}
+  {% assign insertion = latest_block | append: split_point %}
+  {{ content | replace_first: split_point, insertion }}
 {% else %}
-{{ content }}{{ latest_block }}
+  {{ content }}{{ latest_block }}
 {% endif %}
-<footer id="contact"><a href="mailto:yanqing@mail.iap.ac.cn">yanqing@mail.iap.ac.cn</a><a href="https://www.researchgate.net/profile/Qing-Yan-2">ResearchGate ↗</a><a href="#top" data-cn="回到顶部 ↑">Back to top ↑</a></footer><dialog id="viewer" aria-label="Research figure"><div class="bar"><button type="button" data-cn="切换原图大小">Toggle full size</button><button type="button" data-cn="关闭 ×">Close ×</button></div><div class="scroll"><img alt=""></div></dialog>
+
+<!-- Visitor statistics -->
+<section class="visitor-statistics" id="visitor-statistics">
+  <div class="head">
+    <h2 data-cn="全球访客分布">Visitor Statistics</h2>
+    <span data-cn="网站访问者分布">Global visitors</span>
+  </div>
+
+  <div class="visitor-map-container">
+    <a href="https://www.visitordots.com/details/vd_ye7IfnHkzuw2Xz-7Q3619Q6b"
+       target="_blank"
+       rel="noopener noreferrer">
+      <img
+        src="https://map.visitordots.com/vmap/44241258597378.png"
+        alt="Global visitor distribution map"
+        loading="lazy">
+    </a>
+  </div>
+
+  <p class="visitor-caption"
+     data-cn="本网站全球访问者的地理分布。">
+    Geographic distribution of visitors to this website.
+  </p>
+</section>
+
+<footer id="contact">
+  <a href="mailto:yanqing@mail.iap.ac.cn">yanqing@mail.iap.ac.cn</a>
+  <a href="https://www.researchgate.net/profile/Qing-Yan-2">ResearchGate ↗</a>
+  <a href="#top" data-cn="回到顶部 ↑">Back to top ↑</a>
+</footer>
+
+<dialog id="viewer" aria-label="Research figure">
+  <div class="bar">
+    <button type="button" data-cn="切换原图大小">Toggle full size</button>
+    <button type="button" data-cn="关闭 ×">Close ×</button>
+  </div>
+  <div class="scroll">
+    <img alt="">
+  </div>
+</dialog>
+
 <script>
-(()=>{const v=document.getElementById('viewer'),im=v.querySelector('img'),box=im.parentElement;
-if(!v.showModal)return;
-document.querySelectorAll('.feature .zoom').forEach(a=>a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();im.src=a.href;im.alt=a.querySelector('img').alt;box.classList.remove('large');v.showModal();box.scrollTo(0,0)});
-v.querySelectorAll('button')[1].onclick=()=>v.close();
-v.onclick=e=>{if(e.target===v)v.close()};
-im.onclick=v.querySelector('button').onclick=()=>{box.classList.toggle('large');box.scrollTo(0,0)};
+(()=>{
+  const v=document.getElementById('viewer'),
+        im=v.querySelector('img'),
+        box=im.parentElement;
+
+  if(!v.showModal)return;
+
+  document.querySelectorAll('.feature .zoom').forEach(a=>a.onclick=e=>{
+    if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();
+    im.src=a.href;
+    im.alt=a.querySelector('img').alt;
+    box.classList.remove('large');
+    v.showModal();
+    box.scrollTo(0,0);
+  });
+
+  v.querySelectorAll('button')[1].onclick=()=>v.close();
+  v.onclick=e=>{if(e.target===v)v.close()};
+
+  im.onclick=v.querySelector('button').onclick=()=>{
+    box.classList.toggle('large');
+    box.scrollTo(0,0);
+  };
 })();
 </script>
+
 <script>
-const btn=document.querySelector('button'),items=[...document.querySelectorAll('[data-cn]')];items.forEach(x=>x.dataset.en=x.textContent)
-btn.onclick=()=>{let cn=btn.textContent==='中文';document.documentElement.lang=cn?'zh-CN':'en';items.forEach(x=>x.textContent=cn?x.dataset.cn:x.dataset.en);btn.textContent=cn?'EN':'中文'}
-</script></body></html>
+const btn=document.querySelector('button'),
+      items=[...document.querySelectorAll('[data-cn]')];
+
+items.forEach(x=>x.dataset.en=x.textContent);
+
+btn.onclick=()=>{
+  let cn=btn.textContent==='中文';
+  document.documentElement.lang=cn?'zh-CN':'en';
+  items.forEach(x=>x.textContent=cn?x.dataset.cn:x.dataset.en);
+  btn.textContent=cn?'EN':'中文';
+};
+</script>
+
+</body>
+</html>
