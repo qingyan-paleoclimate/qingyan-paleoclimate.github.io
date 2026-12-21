@@ -6,7 +6,6 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<div markdown="0">
 <header>
 <div class="wrap">
 <div class="label">Paleoclimate modeling</div>
@@ -70,4 +69,3 @@ redirect_from:
   </p>
 
 </section>
-</div>
