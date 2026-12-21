@@ -1,3 +1,4 @@
+---
 layout: atlas
 permalink: /
 title: "Qing Yan | 燕青"
