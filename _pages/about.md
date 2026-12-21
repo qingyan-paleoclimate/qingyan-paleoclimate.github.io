@@ -40,4 +40,3 @@ redirect_from:
 <p data-cn="我是燕青，中国科学院大气物理研究所研究员、博士生导师。">I am a professor and PhD supervisor at the Institute of Atmospheric Physics, Chinese Academy of Sciences.</p>
 <p data-cn="2008 年，我在兰州大学大气科学学院获得学士学位，2013 年在中国科学院大气物理研究所获得博士学位。">I received my bachelor's degree from the College of Atmospheric Sciences at Lanzhou University in 2008 and my PhD from the Institute of Atmospheric Physics, Chinese Academy of Sciences, in 2013.</p>
 </div></section>
-</div>
